@@ -1,0 +1,4 @@
+# RemoteDesk 依赖（Windows）
+# 安装: python -m pip install -r requirements.txt
+Pillow>=9.0
+pywin32>=300
